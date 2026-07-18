@@ -2074,7 +2074,7 @@
 
                         <section class="site-footer__footer">
                             <div class="site-footer__legal">
-                                <span>Copyright © 2019 – 2026 LANDAKTOTO. All Rights Reserved</span>
+                                <span>Copyright © 2019 – 2026 LANDAKTOTO x Anak Baru. All Rights Reserved</span>
                                 <a href="##$$##/">Cookie settings</a>
                                 <a href="##$$##/">Cookie Policy</a>
                                 <a href="##$$##/">Peta Situs</a>
